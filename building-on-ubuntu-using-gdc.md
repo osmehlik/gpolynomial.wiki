@@ -7,10 +7,10 @@ This code builds easily on ubuntu (15.10 and 16.04) easily, with gdc, although i
 
 3. Clone the existing Makefile but change the definitions of DC, DFLAGS, and DLIBS to read as follows
 
-    DC     := gdc
-    PKG    := gtkd-3
-    DFLAGS := $(shell pkg-config --cflags $(PKG))
-    DLIBS  := $(shell pkg-config --libs   $(PKG))
+`    DC     := gdc`
+    `PKG    := gtkd-3`
+    `DFLAGS := $(shell pkg-config --cflags $(PKG))`
+    `DLIBS  := $(shell pkg-config --libs   $(PKG))`
 
 4.  Add -rdynamic to the compilation command:
     $(DC) $(DFLAGS) -o $@ $^ $(DLIBS) -rdynamic
